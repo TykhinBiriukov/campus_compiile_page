@@ -138,6 +138,13 @@ New event blocks should reuse this four-slide structure unless the event genuine
 - Prefer clear phrases such as “coming soon,” “to be announced,” and “provisional programme.”
 - Avoid hype, vague superlatives, and claims such as membership counts or partner counts unless they are verified.
 
+## Supporter logos
+
+- Keep the “Supported by” logos in this order: Infineon, AT-C³, Lovable, Universität Klagenfurt, ÖH Uni Klagenfurt/Celovec, Hackathon Hub.
+- Use the official, full-color logos in equal-height, square-bordered cards with `object-fit: contain`; preserve each logo’s proportions and allow the grid to wrap on narrow screens.
+- AT-C³ and ÖH replace the two unannounced supporter placeholders. Their assets are embedded in the page so the row does not depend on third-party image requests.
+- Logo sources: [AT-C³](https://atc3.at/wp-content/uploads/2025/11/Logo-AT-C3_Farbe.svg) and [ÖH Uni Klagenfurt](https://www-static.oeh-klagenfurt.at/wp-content/uploads/2024/05/OeH-Klagenfurt-Logo-WEB-500x114-1.png).
+
 ## Join section and external services
 
 The Join section is for event email updates. It asks for a name, email address, and optional organization; it does not ask for a study program.
