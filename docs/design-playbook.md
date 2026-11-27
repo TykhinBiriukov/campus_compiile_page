@@ -124,6 +124,7 @@ New event blocks should reuse this four-slide structure unless the event genuine
 
 - Use four equal-height cards with aligned borders.
 - Keep descriptions concrete and short.
+- Participants receive access to virtual hardware for the challenge.
 - The application call to action sits below the cards.
 - “Apply with your team” links directly to the confirmed Luma registration page: `https://luma.com/zua2dwbk`.
 - A red “Register for hackathon” link stays fixed at the bottom right while visitors scroll; on mobile it spans the available width with safe-area spacing. Reserve space below the footer content so the link cannot cover the final contacts.
